@@ -89,7 +89,8 @@ Project_01/
 
 - **data/** – Contains the six CSV datasets used for Python analysis.
 - **outputs/** – Stores the generated analytical summary CSV files and visualization charts.
-- **SQL1/** – Contains the SQL file with queries used for database analysis.
+- **SQL/** – Contains the SQL file with queries used for database analysis.
+- **SQL_Outputs/** – Contains all CSV files genrated by SQL analysis.
 - **Olist_Analysis.ipynb** – Jupyter Notebook containing the step-by-step Python analysis, organized into nine Markdown sections.
 - **README.md** – Documents the project, its objectives, methodology, tools, and findings.
 
