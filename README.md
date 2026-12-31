@@ -70,8 +70,15 @@ Project_01/
 │   ├── top_category.png
 │   └── top_state_by_orders.png
 │
-├── SQL1/
+├── SQL/
 │   └── analysis_by_SQL.sql
+│
+├── SQL_Outputs/
+│   ├── Late_Delivery_Analysis.csv
+│   ├── Monthly_Item_Sales.csv
+│   ├── Orders_By_Customer_State.csv
+│   ├── Review_Score_By_Delivery_Performance.csv
+│   └── Sales_By_Product_Category.csv
 │
 ├── Olist_Analysis.ipynb
 │
