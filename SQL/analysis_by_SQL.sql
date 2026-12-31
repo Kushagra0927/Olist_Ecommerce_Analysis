@@ -94,23 +94,3 @@ JOIN review_scores r
     ON d.order_id = r.order_id
 GROUP BY d.delivery_status
 ORDER BY avg_review_score;
-
-SELECT
-    COALESCE(
-        t.product_category_name_english,
-        p.product_category_name,
-        'unknown'
-    ) AS category,
-    COUNT(*) AS items_sold,
-    SUM(i.price) AS item_sales
-FROM olist_order_items_dataset i
-JOIN olist_products_dataset p
-    ON i.product_id = p.product_id
-LEFT JOIN product_category_name_translation t
-    ON p.product_category_name = t.product_category_name
-WHERE COALESCE(
-        t.product_category_name_english,
-        p.product_category_name,
-        'unknown'
-    ) = 'bed_bath_table'
-GROUP BY category;
